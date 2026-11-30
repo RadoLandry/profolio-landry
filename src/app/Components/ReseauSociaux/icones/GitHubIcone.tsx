@@ -9,10 +9,9 @@ const GitHubIcone = () => {
         viewBox="0 -0.5 48 48"
         version="1.1"
         xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+        focusable="false"
       >
-        <title>Github-color</title>
-        <desc>Created with Sketch.</desc>
-        <defs></defs>
         <g
           id="Icons"
           stroke="none"

@@ -6,12 +6,19 @@ const contactInfos = [
   {
     icon: PhoneIcone,
     title: "Contact",
-    details: ["Mobile: +261 32 44 752 98 | +261 33 14 414 28", "Mail: randriaradolandry@gmail.com"]
+    details: [
+      { text: "Mobile : +261 32 44 752 98", href: "tel:+261324475298" },
+      { text: "Mobile : +261 33 14 414 28", href: "tel:+261331441428" },
+      { text: "Mail : randriaradolandry@gmail.com", href: "mailto:randriaradolandry@gmail.com" },
+    ],
   },
   {
     icon: IconeAdress,
     title: "Adresse",
-    details: ["Lot près VB 72 Bis SA Ambatoroka", "Antananarivo, Madagascar"]
+    details: [
+      { text: "Lot près VB 72 Bis SA Ambatoroka" },
+      { text: "Antananarivo, Madagascar" },
+    ],
   },
 ];
 

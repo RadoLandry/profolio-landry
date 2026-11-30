@@ -14,9 +14,8 @@
     z-index: -1;
     width: 100%;
     height: 350px;
-    background-color: #152642;
-    filter: blur(160px);
-    border-radius: 30%;
+    background: radial-gradient(ellipse at center, rgba(21, 38, 66, 1) 0%, rgba(21, 38, 66, 0) 70%);
+    pointer-events: none;
     justify-content: center;
     align-items: center;
     margin-left: auto;

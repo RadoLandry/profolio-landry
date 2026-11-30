@@ -1,4 +1,3 @@
-'use client';
 import contactInfos from './ContactInfo';
 import ReseauSociaux from '../ReseauSociaux/ReseauSociaux';
 
@@ -11,13 +10,19 @@ const ContactSection = () => {
       <ul className="mb-6 md:mb-0">
         {contactInfos.map((info) => (
           <li key={info.title} className="flex">
-            <div className="flex h-10 w-10 items-center justify-center rounded bg-blue-900 text-gray-50">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded bg-blue-900 text-gray-50" aria-hidden="true">
               <info.icon />
             </div>
             <div className="ml-4 mb-4">
               <h3 className="mb-2 text-lg font-medium leading-6 text-white">{info.title}</h3>
-              {info.details.map((detail, detailIndex) => (
-                <p key={detailIndex} className="text-slate-400">{detail}</p>
+              {info.details.map((detail) => (
+                <p key={detail.text} className="text-slate-400">
+                  {'href' in detail ? (
+                    <a href={detail.href} className="hover:text-white hover:underline break-words">{detail.text}</a>
+                  ) : (
+                    detail.text
+                  )}
+                </p>
               ))}
             </div>
           </li>

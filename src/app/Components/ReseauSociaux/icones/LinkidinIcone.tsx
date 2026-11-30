@@ -2,7 +2,7 @@ import React from 'react'
 
 function LinkidinIcone() {
   return (
-    <svg width="50px" height="50px" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg width="50px" height="50px" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
         <rect x="2" y="2" width="28" height="28" rx="14" fill="#1275B1"/>
         <path d="M12.6186 9.69215C12.6186 10.6267 11.8085 11.3843 10.8093 11.3843C9.81004 11.3843 9 10.6267 9 9.69215C9 8.7576 9.81004 8 10.8093 8C11.8085 8 12.6186 8.7576 12.6186 9.69215Z" fill="white"/>
         <path d="M9.24742 12.6281H12.3402V22H9.24742V12.6281Z" fill="white"/>
